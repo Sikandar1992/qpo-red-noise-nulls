@@ -1,0 +1,20 @@
+upper limit at Jan 21 2014 (< 6.28e-8): treated as a missing bin
+upper limit at Jan 16 2015 (< 3.30e-8): treated as a missing bin
+PKS 0521-36, fixed, flux, Gaussian: 220 of 222 bins of 30 d (18.2 yr), 2 missing; quantity flux; measurement noise = 3.1 % of variance; 168 trial periods 0.5-6.1 yr
+simulations done in 258 s
+
+Best power law: PL 0.7
+Best overall:   BPL 0.5->1.5, bend 0.25 yr  (log-likelihood better than best power law by 0.1)
+Shapes within log-likelihood 8 of best: 25 (16 bending)
+
+null procedure                                   period [yr]    p-value  sigma
+power law, best fit                                     2.28   5.50e-02   1.92
+bending PL, best fit                                    2.28   8.55e-02   1.72
+power law, calibrated                                   2.28   5.48e-02   1.92
+bending PL, calibrated at best fit                      2.28   7.23e-02   1.80
+bending PL, calibrated, averaged (recommended)          2.28   6.34e-02   1.86
+bending PL, confidence set (most cautious)              2.28   8.44e-02   1.73
+
+Highest Lomb-Scargle peak: 2.28 yr
+Smallest calibrated p-value reachable: 5.0e-05 (4.06 sigma)
+wrote pks0521_fixed_flux.json, pks0521_fixed_flux.png

@@ -1,0 +1,40 @@
+{
+ "label": "PG 1553+113, fixed index, flux: 2.18-yr prediction",
+ "quantity": "flux",
+ "period": 2.18,
+ "cutoff_mjd": 57222.65,
+ "n_train": 83,
+ "n_test": 137,
+ "r_obs": 0.32010010541063627,
+ "predicted_maxima_year": [
+  2017.1556638642837,
+  2019.3356638642836,
+  2021.5156638642836,
+  2023.6956638642837,
+  2025.8756638642838,
+  2028.0556638642836
+ ],
+ "p_floor": 1.999960000799984e-05,
+ "results": {
+  "best power law (PL 1.4)": {
+   "p": 0.008199836003279934,
+   "sigma_one_sided": 2.399897305492784
+  },
+  "best overall (BPL 0.5->2, bend 2 yr)": {
+   "p": 0.020179596408071838,
+   "sigma_one_sided": 2.0500536797167745
+  },
+  "likelihood average over 109 allowed shapes": {
+   "p": 0.01506648867096889,
+   "sigma_one_sided": 2.16833802454827
+  },
+  "largest p among allowed shapes": {
+   "p": 0.05321893562128757,
+   "sigma_one_sided": 1.6144130117816942
+  },
+  "largest p over all 151 shapes (BPL 0->3, bend 2 yr)": {
+   "p": 0.05321893562128757,
+   "sigma_one_sided": 1.6144130117816942
+  }
+ }
+}

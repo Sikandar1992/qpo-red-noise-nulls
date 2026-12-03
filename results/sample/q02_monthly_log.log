@@ -1,0 +1,96 @@
+nohup: ignoring input
+150 sources listed; cadence monthly; quantity logflux
+  3 1ES 0647+250             PL 1.3                       pl_fit 5.9e-01  bpl_avg 6.0e-01  P 1.40 yr  (74 s, total 74 s)
+  4 1ES 0806+524             BPL 0->2, bend 3 yr          pl_fit 9.5e-02  bpl_avg 1.3e-01  P 0.69 yr  (71 s, total 145 s)
+  5 1ES 1959+650             BPL 1->2.5, bend 0.25 yr     pl_fit 7.3e-02  bpl_avg 1.3e-01  P 0.84 yr  (76 s, total 221 s)
+  8 1ES 2344+514             BPL 0.5->2, bend 0.5 yr      pl_fit 3.4e-01  bpl_avg 4.5e-01  P 0.54 yr  (70 s, total 291 s)
+  9 1H 1013+498              PL 1.1                       pl_fit 8.2e-01  bpl_avg 8.7e-01  P 3.04 yr  (70 s, total 361 s)
+ 11 1H 1720+117              BPL 0.5->2.5, bend 1 yr      pl_fit 1.5e-01  bpl_avg 4.1e-01  P 1.79 yr  (70 s, total 431 s)
+ 21 3C 279                   BPL 0.5->1.5, bend 30 yr     pl_fit 6.0e-01  bpl_avg 7.3e-01  P 3.26 yr  (68 s, total 500 s)
+ 22 3C 345                   PL 1.3                       pl_fit 7.3e-01  bpl_avg 7.6e-01  P 2.07 yr  (69 s, total 569 s)
+ 23 3C 454.3                 BPL 1->2, bend 5 yr          pl_fit 4.5e-02  bpl_avg 1.8e-01  P 1.18 yr  (71 s, total 640 s)
+ 24 3C 66A                   BPL 1->2.5, bend 0.5 yr      pl_fit 4.3e-01  bpl_avg 7.9e-01  P 0.55 yr  (70 s, total 711 s)
+ 28 4C +01.28                BPL 0->2, bend 3 yr          pl_fit 2.0e-01  bpl_avg 8.2e-01  P 1.22 yr  (70 s, total 781 s)
+ 30 4C +47.08                BPL 0->3, bend 2 yr          pl_fit 2.6e-01  bpl_avg 3.0e-01  P 1.10 yr  (70 s, total 851 s)
+ 31 4C +55.17                PL 2.9                       pl_fit 4.1e-01  bpl_avg 3.2e-01  P 1.49 yr  (70 s, total 922 s)
+ 35 AP Librae                PL 1                         pl_fit 1.1e-01  bpl_avg 9.7e-02  P 0.58 yr  (70 s, total 992 s)
+ 36 B2 1215+30               BPL 1->1.5, bend 0.25 yr     pl_fit 2.8e-01  bpl_avg 4.1e-01  P 2.85 yr  (70 s, total 1062 s)
+ 40 B2 2234+28A              BPL 0.5->3, bend 1 yr        pl_fit 3.7e-02  bpl_avg 5.5e-01  P 1.42 yr  (71 s, total 1132 s)
+ 41 B3 0133+388              BPL 1->3, bend 0.25 yr       pl_fit 2.4e-01  bpl_avg 3.2e-01  P 0.54 yr  (71 s, total 1203 s)
+ 42 BL Lac                   PL 1.2                       pl_fit 4.0e-01  bpl_avg 3.1e-01  P 1.86 yr  (68 s, total 1271 s)
+ 43 CTA 102                  PL 1.3                       pl_fit 7.6e-01  bpl_avg 7.9e-01  P 1.15 yr  (71 s, total 1342 s)
+ 48 GB6 J1037+5711           BPL 1->2.5, bend 0.5 yr      pl_fit 1.1e-01  bpl_avg 2.6e-01  P 1.33 yr  (69 s, total 1411 s)
+ 49 GB6 J1542+6129           PL 1.3                       pl_fit 5.5e-01  bpl_avg 5.6e-01  P 0.95 yr  (70 s, total 1481 s)
+ 50 GB6 J1838+4802           BPL 1->3, bend 1 yr          pl_fit 6.4e-01  bpl_avg 8.1e-01  P 1.05 yr  (69 s, total 1550 s)
+ 52 KUV 00311-1938           BPL 0.5->3, bend 2 yr        pl_fit 9.0e-02  bpl_avg 1.1e-01  P 1.82 yr  (69 s, total 1619 s)
+ 53 MG1 J021114+1051         BPL 0->1.5, bend 5 yr        pl_fit 3.9e-01  bpl_avg 9.3e-01  P 0.85 yr  (70 s, total 1689 s)
+ 56 MH 2136-428              BPL 0.5->1.5, bend 5 yr      pl_fit 2.3e-01  bpl_avg 5.3e-01  P 1.82 yr  (70 s, total 1759 s)
+ 57 Mkn 421                  BPL 0.5->1.5, bend 1 yr      pl_fit 6.4e-02  bpl_avg 1.0e-01  P 0.54 yr  (71 s, total 1830 s)
+ 58 Mkn 501                  BPL 1->2.5, bend 0.25 yr     pl_fit 2.8e-01  bpl_avg 3.0e-01  P 0.55 yr  (68 s, total 1898 s)
+ 62 NVSS J141826-023336      BPL 0->3, bend 3 yr          pl_fit 1.0e-03  bpl_avg 3.3e-03  P 2.46 yr  (70 s, total 1968 s)
+ 67 OJ 014                   BPL 0->2, bend 5 yr          pl_fit 4.4e-02  bpl_avg 3.1e-01  P 4.14 yr  (69 s, total 2037 s)
+ 68 OJ 287                   BPL 1->2.5, bend 0.25 yr     pl_fit 1.3e-01  bpl_avg 1.2e-01  P 0.90 yr  (68 s, total 2105 s)
+ 73 PG 1218+304              BPL 0->2.5, bend 10 yr       pl_fit 4.6e-01  bpl_avg 3.1e-01  P 1.38 yr  (70 s, total 2175 s)
+ 75 PG 1246+586              BPL 0.5->2, bend 5 yr        pl_fit 1.4e-01  bpl_avg 2.1e-01  P 2.12 yr  (70 s, total 2245 s)
+ 76 PG 1553+113              BPL 0.5->2.5, bend 2 yr      pl_fit 2.5e-04  bpl_avg 3.6e-03  P 2.12 yr  (70 s, total 2315 s)
+ 77 PKS 0118-272             BPL 0.5->3, bend 5 yr        pl_fit 4.4e-01  bpl_avg 2.6e-01  P 0.84 yr  (70 s, total 2385 s)
+ 80 PKS 0301-243             BPL 0.5->3, bend 2 yr        pl_fit 3.6e-01  bpl_avg 7.7e-01  P 2.17 yr  (70 s, total 2455 s)
+ 83 PKS 0426-380             BPL 0->1.5, bend 30 yr       pl_fit 2.3e-01  bpl_avg 3.0e-01  P 1.05 yr  (71 s, total 2526 s)
+ 84 PKS 0447-439             BPL 0->2, bend 2 yr          pl_fit 3.0e-03  bpl_avg 1.1e-01  P 1.22 yr  (68 s, total 2594 s)
+ 85 PKS 0454-234             BPL 0->2, bend 3 yr          pl_fit 8.7e-02  bpl_avg 6.5e-01  P 1.57 yr  (68 s, total 2662 s)
+ 86 PKS 0537-441             BPL 0.5->1.5, bend 30 yr     pl_fit 1.5e-01  bpl_avg 5.0e-01  P 0.74 yr  (68 s, total 2730 s)
+ 88 PKS 0735+17              BPL 1->3, bend 0.25 yr       pl_fit 4.3e-01  bpl_avg 4.7e-01  P 0.73 yr  (70 s, total 2800 s)
+ 89 PKS 0736+01              BPL 0.5->1.5, bend 1 yr      pl_fit 3.0e-01  bpl_avg 5.3e-01  P 0.68 yr  (70 s, total 2871 s)
+ 90 PKS 0823-223             BPL 1->2.5, bend 0.5 yr      pl_fit 1.8e-01  bpl_avg 5.0e-01  P 0.61 yr  (68 s, total 2938 s)
+ 91 PKS 0903-57              PL 1.2                       pl_fit 8.6e-01  bpl_avg 8.9e-01  P 0.72 yr  (71 s, total 3009 s)
+ 95 PKS 1424+240             BPL 1.5->2, bend 0.5 yr      pl_fit 2.3e-01  bpl_avg 1.9e-01  P 1.47 yr  (71 s, total 3081 s)
+ 96 PKS 1424-41              PL 1.7                       pl_fit 1.3e-01  bpl_avg 1.6e-01  P 0.95 yr  (70 s, total 3151 s)
+ 97 PKS 1440-389             PL 1.6                       pl_fit 6.2e-01  bpl_avg 6.3e-01  P 0.56 yr  (70 s, total 3221 s)
+ 99 PKS 1510-089             BPL 1->2.5, bend 0.25 yr     pl_fit 5.7e-01  bpl_avg 9.6e-01  P 0.76 yr  (71 s, total 3292 s)
+102 PKS 2005-489             BPL 0.5->3, bend 2 yr        pl_fit 6.6e-01  bpl_avg 4.7e-01  P 1.98 yr  (70 s, total 3362 s)
+103 PKS 2155-304             BPL 0->1.5, bend 3 yr        pl_fit 1.1e-01  bpl_avg 6.1e-01  P 1.72 yr  (68 s, total 3430 s)
+105 PKS 2233-148             BPL 0->1.5, bend 2 yr        pl_fit 3.2e-02  bpl_avg 3.4e-01  P 1.04 yr  (69 s, total 3499 s)
+107 PMN J0334-3725           BPL 0.5->3, bend 1 yr        pl_fit 1.5e-01  bpl_avg 1.9e-01  P 0.71 yr  (70 s, total 3569 s)
+110 PMN J0810-7530           FAILED
+117 RBS 1040                 FAILED
+121 RGB J2243+203            BPL 0->2, bend 3 yr          pl_fit 4.5e-02  bpl_avg 7.3e-02  P 1.02 yr  (71 s, total 3778 s)
+129 S2 0109+22               BPL 0->1.5, bend 3 yr        pl_fit 3.7e-01  bpl_avg 7.5e-01  P 0.83 yr  (70 s, total 3849 s)
+130 S4 1749+70               BPL 1->1.5, bend 0.5 yr      pl_fit 6.4e-01  bpl_avg 7.8e-01  P 1.49 yr  (70 s, total 3919 s)
+131 S5 0716+71               PL 1.2                       pl_fit 3.2e-01  bpl_avg 2.5e-01  P 0.97 yr  (70 s, total 3989 s)
+133 S5 1803+784              BPL 0.5->1.5, bend 2 yr      pl_fit 6.9e-01  bpl_avg 9.3e-01  P 0.52 yr  (71 s, total 4060 s)
+136 TXS 0059+581             BPL 0->2, bend 2 yr          pl_fit 1.9e-02  bpl_avg 3.0e-01  P 0.88 yr  (69 s, total 4129 s)
+137 TXS 0506+056             PL 1.4                       pl_fit 4.1e-01  bpl_avg 4.0e-01  P 1.60 yr  (71 s, total 4200 s)
+138 TXS 0518+211             BPL 0.5->3, bend 2 yr        pl_fit 7.0e-02  bpl_avg 1.2e-01  P 3.14 yr  (70 s, total 4270 s)
+139 TXS 0603+476             BPL 1->2, bend 1 yr          pl_fit 1.9e-01  bpl_avg 2.9e-01  P 1.06 yr  (70 s, total 4340 s)
+140 TXS 0628-240             BPL 1->3, bend 30 yr         pl_fit 1.1e-01  bpl_avg 1.6e-01  P 5.36 yr  (68 s, total 4408 s)
+142 TXS 1055+567             BPL 0.5->3, bend 1 yr        pl_fit 2.3e-01  bpl_avg 5.5e-01  P 0.89 yr  (70 s, total 4478 s)
+143 TXS 1452+516             BPL 0.5->3, bend 1 yr        pl_fit 1.0e-01  bpl_avg 7.0e-01  P 0.98 yr  (70 s, total 4548 s)
+147 TXS 1902+556             BPL 0->2, bend 3 yr          pl_fit 4.2e-02  bpl_avg 3.2e-01  P 3.14 yr  (70 s, total 4619 s)
+149 Ton 0396                 FAILED
+150 Ton 599                  BPL 0->1.5, bend 30 yr       pl_fit 7.0e-01  bpl_avg 8.4e-01  P 0.81 yr  (71 s, total 4757 s)
+
+Status: ok: 65, skipped: UL fraction 0.15: 5, skipped: UL fraction 0.12: 4, skipped: UL fraction 0.14: 4, skipped: UL fraction 0.33: 4, skipped: UL fraction 0.18: 4, skipped: UL fraction 0.17: 4, skipped: UL fraction 0.24: 3, skipped: UL fraction 0.23: 3, skipped: UL fraction 0.31: 3, skipped: UL fraction 0.59: 3, skipped: UL fraction 0.38: 3, skipped: UL fraction 0.11: 3, skipped: UL fraction 0.55: 2, skipped: UL fraction 0.65: 2, skipped: UL fraction 0.52: 2, skipped: UL fraction 0.35: 2, skipped: UL fraction 0.16: 2, skipped: UL fraction 0.30: 2, skipped: UL fraction 0.47: 2, skipped: UL fraction 0.62: 2, skipped: UL fraction 0.50: 1, skipped: UL fraction 0.28: 1, analyse_lat_qpo failed (see qpo_batch_monthly_logflux/runs/J1150.6+4154.log): 1, skipped: UL fraction 0.46: 1, skipped: UL fraction 0.20: 1, skipped: UL fraction 0.56: 1, skipped: UL fraction 0.49: 1, skipped: UL fraction 0.58: 1, skipped: UL fraction 0.41: 1, skipped: UL fraction 0.36: 1, skipped: UL fraction 0.51: 1, analyse_lat_qpo failed (see qpo_batch_monthly_logflux/runs/J0811.0-7529.log): 1, skipped: UL fraction 0.39: 1, skipped: UL fraction 0.13: 1, skipped: UL fraction 0.57: 1, skipped: UL fraction 0.29: 1, skipped: UL fraction 0.32: 1, skipped: UL fraction 0.87: 1, skipped: UL fraction 0.71: 1, skipped: UL fraction 0.42: 1, skipped: UL fraction 0.45: 1, skipped: UL fraction 0.26: 1, skipped: UL fraction 0.27: 1, skipped: UL fraction 0.19: 1, skipped: UL fraction 0.40: 1, analyse_lat_qpo failed (see qpo_batch_monthly_logflux/runs/J0915.9+2933.log): 1
+
+65 light curves analysed. Chance expectation at 3 sigma: 0.18
+Bending shape chosen as best: 52 of 65
+procedure   p<0.0027  p<0.0455
+pl_fit             2        10
+pl_cal             2         4
+bpl_fit            0         2
+bpl_cal            0         2
+bpl_avg            0         2
+bpl_sup            0         2
+
+Split by duty cycle (median 5.5%): counts at 3 sigma
+  duty above median      N  32  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N  33  pl_fit 2  pl_cal 2  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  FSRQ                   N  12  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  BLL                    N  51  pl_fit 2  pl_cal 2  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  comparison             N   2  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+
+Sources at 3 sigma with pl_fit or bpl_avg:
+              ASSOC type   duty            best_overall  P_pl_fit_yr  p_pl_fit  p_bpl_fit  p_bpl_avg  p_bpl_sup
+NVSS J141826-023336  BLL 0.0000     BPL 0->3, bend 3 yr     2.464066   0.00100   0.005249   0.003277   0.005499
+        PG 1553+113  BLL 0.0053 BPL 0.5->2.5, bend 2 yr     2.120243   0.00025   0.009498   0.003593   0.020622
+
+Wrote qpo_batch_monthly_logflux/qpo_batch_summary.csv and qpo_batch_pvalues.*

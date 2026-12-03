@@ -1,0 +1,49 @@
+{
+ "label": "AP Librae",
+ "quantity": "flux",
+ "n_bins": 221,
+ "simulation": "Emmanoulopoulos",
+ "intrinsic_pdf": "lognormal",
+ "sigma_lnF": 0.38742684704790264,
+ "emp_iter_max": 200,
+ "n_missing": 1,
+ "white_fraction": 0.10730399489451847,
+ "best_pl": "PL 1",
+ "best_overall": "PL 1",
+ "dlogL_bpl_minus_pl": 0.0,
+ "n_conf_set": 107,
+ "p_floor": 0.00012498437695288088,
+ "results": {
+  "pl_fit": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.18270432391902025,
+   "sigma": 1.332474474101955
+  },
+  "bpl_fit": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.18270432391902025,
+   "sigma": 1.332474474101955
+  },
+  "pl_cal": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.20972378452693413,
+   "sigma": 1.2543253196712807
+  },
+  "bpl_cal": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.1378577677790276,
+   "sigma": 1.4838158999121243
+  },
+  "bpl_avg": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.15524875580041678,
+   "sigma": 1.421233957477979
+  },
+  "bpl_sup": {
+   "period_yr": 0.5807033835127327,
+   "p": 0.2184726909136358,
+   "sigma": 1.2305995038327142
+  }
+ },
+ "lsp_peak_period_yr": 4.798443747973631
+}

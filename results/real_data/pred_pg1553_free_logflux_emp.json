@@ -1,0 +1,45 @@
+{
+ "label": "PG 1553+113, free, ln flux, E13",
+ "quantity": "logflux",
+ "period": 2.18,
+ "cutoff_mjd": 57222.65,
+ "n_train": 83,
+ "n_test": 137,
+ "r_obs": 0.3460347698943083,
+ "predicted_maxima_year": [
+  2017.0497913515649,
+  2019.2297913515647,
+  2021.4097913515648,
+  2023.5897913515648,
+  2025.7697913515647,
+  2027.9497913515647
+ ],
+ "p_floor": 1.999960000799984e-05,
+ "simulation": "Emmanoulopoulos",
+ "intrinsic_pdf": "normal",
+ "sigma_lnF": 0.3123034361327165,
+ "emp_iter_max": 200,
+ "white_fraction": 0.27430391217325717,
+ "results": {
+  "best power law (PL 1.2)": {
+   "p": 0.004159916801663967,
+   "sigma_one_sided": 2.6388069812726243
+  },
+  "best overall (BPL 0.5->2, bend 2 yr)": {
+   "p": 0.011659766804663907,
+   "sigma_one_sided": 2.268158733833608
+  },
+  "likelihood average over 101 allowed shapes": {
+   "p": 0.010867030573466541,
+   "sigma_one_sided": 2.2949836528546608
+  },
+  "largest p among allowed shapes": {
+   "p": 0.030739385212295755,
+   "sigma_one_sided": 1.8700363485895526
+  },
+  "largest p over all 151 shapes (BPL 0->3, bend 2 yr)": {
+   "p": 0.030739385212295755,
+   "sigma_one_sided": 1.8700363485895526
+  }
+ }
+}

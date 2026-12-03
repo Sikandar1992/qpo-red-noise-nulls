@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "qpo-red-noise-nulls: code for 'The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars'"
+authors:
+  - family-names: Akbar
+    given-names: Sikandar
+  - family-names: Shah
+    given-names: Zahir
+  - family-names: Malik
+    given-names: Zahoor
+license: MIT
+repository-code: "https://github.com/Sikandar1992/qpo-red-noise-nulls"
+preferred-citation:
+  type: article
+  title: "The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars"
+  authors:
+    - family-names: Akbar
+      given-names: Sikandar
+    - family-names: Shah
+      given-names: Zahir
+    - family-names: Malik
+      given-names: Zahoor
+  journal: "submitted"
+  year: 2026

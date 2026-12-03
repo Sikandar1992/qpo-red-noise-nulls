@@ -1,0 +1,18 @@
+[PASS] spectrum kept, shape (1.0, 1.0, 1.0), sigma 0.5: mean periodogram E13/TK in searched band 0.98-1.07; largest change at any frequency 12 %
+[INFO] spectrum, shape (1.0, 1.0, 1.0), sigma 1.0: mean periodogram E13/TK in searched band 0.89-1.17; largest change at any frequency 32 %
+[INFO] spectrum, shape (2.0, 2.0, 1.0), sigma 0.5: mean periodogram E13/TK in searched band 1.02-1.50; largest change at any frequency 136 %
+[INFO] spectrum, shape (2.0, 2.0, 1.0), sigma 1.0: mean periodogram E13/TK in searched band 1.06-3.08; largest change at any frequency 502 %
+[PASS] spectrum kept, shape (0.0, 2.0, 1.0), sigma 0.5: mean periodogram E13/TK in searched band 0.94-1.04; largest change at any frequency 15 %
+[INFO] spectrum, shape (0.0, 2.0, 1.0), sigma 1.0: mean periodogram E13/TK in searched band 0.90-1.06; largest change at any frequency 43 %
+[PASS] spectrum kept, shape (0.0, 2.0, 3.0), sigma 0.5: mean periodogram E13/TK in searched band 0.96-1.06; largest change at any frequency 30 %
+[INFO] spectrum, shape (0.0, 2.0, 3.0), sigma 1.0: mean periodogram E13/TK in searched band 0.88-1.21; largest change at any frequency 121 %
+[PASS] log-normal values, sigma 0.5: KS p = 0.55; std of ln F = 0.497 (input 0.5)
+[PASS] convergence, sigma 0.5: 100.0 % converged; median 35, 99th percentile 76 iterations
+[PASS] log-normal values, sigma 1.0: KS p = 0.57; std of ln F = 0.993 (input 1.0)
+[PASS] convergence, sigma 1.0: 100.0 % converged; median 55, 99th percentile 120 iterations
+[PASS] global p uniform, true E13 null (1.0, 1.0, 1.0), sigma 0.7: KS p = 0.38; below 0.0455: 4.58 %
+[INFO] E13 data ((1.0, 1.0, 1.0), sigma 0.7) against a Gaussian null of the same PSD: below 0.0455: 3.08 %, below 0.0027: 0.14 % (nominal 4.55 and 0.27; 5000 light curves)
+[PASS] global p uniform, true E13 null (0.0, 2.0, 1.0), sigma 0.7: KS p = 0.57; below 0.0455: 4.44 %
+[INFO] E13 data ((0.0, 2.0, 1.0), sigma 0.7) against a Gaussian null of the same PSD: below 0.0455: 2.68 %, below 0.0027: 0.06 % (nominal 4.55 and 0.27; 5000 light curves)
+
+9 of 9 checks passed

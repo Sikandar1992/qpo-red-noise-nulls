@@ -1,0 +1,30 @@
+235 bins of 28 d, 166 trial periods, 151 shapes, bank 3000, ncal 6000, K 6000, 2 processes
+bank ready after 23 s
+calibration ready after 72 s
+done after 75 s
+
+FALSE-ALARM RATES in % at 3 sigma (nominal 0.27), 2 sigma in brackets (nominal 4.55)
+
+B3 (K = 6000)
+  pl_fit           19.483 +- 0.570   (74.02)
+  bpl_fit           0.100 +- 0.041   ( 2.90)
+  pl_cal            3.450 +- 0.240   (47.00)
+  bpl_cal           0.217 +- 0.060   ( 4.88)
+  bpl_cal_or        0.383 +- 0.080   ( 4.58)
+  bpl_avg_d2        0.150 +- 0.050   ( 4.90)
+  bpl_avg_d4        0.150 +- 0.050   ( 4.72)
+  bpl_avg_d8        0.133 +- 0.047   ( 4.73)
+  bpl_avgfam_d2     0.150 +- 0.050   ( 4.77)
+  bpl_avgfam_d4     0.150 +- 0.050   ( 4.22)
+  bpl_avgfam_d8     0.067 +- 0.033   ( 3.57)
+  bpl_sup_d8        0.017 +- 0.017   ( 0.72)
+
+BY FITTED POWER-LAW INDEX (3 sigma rate in %)
+
+Delta lnL = best bending - best power law
+  B3     P(dlnL>0) 0.990  P(dlnL>2) 0.802  95% 7.76  99% 10.40
+
+FITS AT THE STEEP EDGE OF THE GRID (high-frequency slope = grid maximum)
+  B3     bending fit at edge   5.7%  PL fit at edge   0.0%   bpl_cal 3sig edge 0.29 / rest 0.21   bpl_avg_d8 3sig edge 0.00 / rest 0.14
+
+wrote q08_b3s22_far.csv, q08_b3s22_byindex.csv, q08_b3s22_dlnl.csv

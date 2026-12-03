@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.png
+*.pdf
+*_p.npz
+*_lc.csv
+.ipynb_checkpoints/

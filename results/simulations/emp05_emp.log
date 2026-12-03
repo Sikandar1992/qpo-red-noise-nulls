@@ -1,0 +1,13 @@
+235 bins of 28 d (18.0 yr); 166 trial periods 0.5-6.0 yr; 151 null shapes; stretch 8; null generator emp (sigma ln F 0.5); E13 noise models, sigma ln F [0.5]
+bank ready after 228 s
+calibration ready after 688 s
+done in 750 s on 8 process(es)
+
+FALSE-ALARM RATE, trials-corrected '3 sigma', in % (nominal 0.27); 2 sigma in brackets (nominal 4.55)
+true noise                                        pl_reg        pl_fit        pl_cal       bpl_fit       bpl_cal       bpl_avg       bpl_sup        oracle
+PL 1, E13 lognormal 0.5                     0.30 ( 4.6)  0.33 ( 4.7)  0.30 ( 4.7)  0.13 ( 2.0)  0.30 ( 4.5)  0.23 ( 4.1)  0.03 ( 2.0)  0.38 ( 4.5)
+PL 2, E13 lognormal 0.5                     0.02 ( 0.9)  0.37 ( 5.9)  0.83 ( 8.7)  0.20 ( 3.1)  0.78 ( 8.4)  0.38 ( 6.5)  0.00 ( 2.4)  0.18 ( 4.9)
+BPL 0->2, bend 1 yr, E13 lognormal 0.5     13.98 (62.4) 24.75 (75.5) 12.17 (72.4)  0.28 ( 5.0)  0.38 ( 5.3)  0.38 ( 5.6)  0.10 ( 4.2)  0.33 ( 4.6)
+BPL 0->2, bend 3 yr, E13 lognormal 0.5      6.00 (47.8) 18.42 (72.7)  7.75 (58.1)  0.12 ( 3.2)  0.23 ( 4.8)  0.08 ( 4.5)  0.00 ( 1.9)  0.28 ( 4.7)
+
+wrote emp05_emp_far.csv/.png

@@ -1,0 +1,15 @@
+PG 1553+113, 2.10 yr hindsight, E13: flux; period 2.1 yr; training 83 bins (to MJD 57222.65), test 137 bins (11.3 yr, 5.4 cycles); 1 straddling bin(s) unused
+E13 simulations: intrinsic lognormal distribution, sigma(ln F) = 0.277 (measurement noise removed); at most 200 iterations
+E13 check on 500 curves (PL 1): mean iterations 24.9, not converged 0 (0.0 %)
+simulations done in 2386 s
+
+correlation of post-claim data with the predicted cycle: r = 0.581
+predicted maxima after the cutoff (from training phase): 2016.97, 2019.07, 2021.17, 2023.27, 2025.37
+
+null                                                                       p  sigma (1-sided)
+best power law (PL 1.4)                                             2.00e-05             4.11
+best overall (BPL 0.5->2, bend 2 yr)                                4.00e-05             3.94
+likelihood average over 110 allowed shapes                          4.59e-05             3.91
+largest p among allowed shapes                                      3.60e-04             3.38
+largest p over all 151 shapes (BPL 0->3, bend 2 yr)                 3.60e-04             3.38
+wrote pred_pg1553_fixed_flux_P2.10_emp.json, pred_pg1553_fixed_flux_P2.10_emp.png

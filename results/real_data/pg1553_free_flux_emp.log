@@ -1,0 +1,20 @@
+PG 1553+113, monthly, free index, flux, E13: 221 of 222 bins of 30 d (18.2 yr), 1 missing; quantity flux; measurement noise = 23.1 % of variance; 168 trial periods 0.5-6.1 yr
+E13 simulations: intrinsic lognormal distribution, sigma(ln F) = 0.312 (measurement noise removed); at most 200 iterations
+E13 check on 500 curves (PL 1): mean iterations 26.7, not converged 0 (0.0 %)
+simulations done in 4875 s
+
+Best power law: PL 1.3
+Best overall:   BPL 0.5->2, bend 3 yr  (log-likelihood better than best power law by 1.0)
+Shapes within log-likelihood 8 of best: 120 (102 bending)
+
+null procedure                                   period [yr]    p-value  sigma
+power law, best fit                                     2.12   5.94e-03   2.75
+bending PL, best fit                                    2.12   4.60e-02   2.00
+power law, calibrated                                   2.12   9.60e-03   2.59
+bending PL, calibrated at best fit                      2.12   2.34e-02   2.27
+bending PL, calibrated, averaged (recommended)          2.12   2.84e-02   2.19
+bending PL, confidence set (most cautious)              2.12   5.53e-02   1.92
+
+Highest Lomb-Scargle peak: 2.12 yr
+Smallest calibrated p-value reachable: 2.0e-05 (4.26 sigma)
+wrote pg1553_free_flux_emp.json, pg1553_free_flux_emp.png

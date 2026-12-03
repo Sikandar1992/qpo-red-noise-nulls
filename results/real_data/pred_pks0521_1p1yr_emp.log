@@ -1,0 +1,17 @@
+upper limit at Jan 21 2014 (< 6.28e-8): treated as a missing bin
+upper limit at Jan 16 2015 (< 3.30e-8): treated as a missing bin
+PKS 0521-36, 1.1 yr, E13: flux; period 1.1 yr; training 151 bins (to MJD 59304.0), test 68 bins (5.6 yr, 5.1 cycles); 1 straddling bin(s) unused
+E13 simulations: intrinsic lognormal distribution, sigma(ln F) = 0.603 (measurement noise removed); at most 200 iterations
+E13 check on 500 curves (PL 1): mean iterations 44.9, not converged 0 (0.0 %)
+simulations done in 1410 s
+
+correlation of post-claim data with the predicted cycle: r = 0.195
+predicted maxima after the cutoff (from training phase): 2022.28, 2023.38, 2024.48, 2025.58, 2026.68
+
+null                                                                       p  sigma (1-sided)
+best power law (PL 0.8)                                             1.02e-01             1.27
+best overall (PL 0.8)                                               1.02e-01             1.27
+likelihood average over 34 allowed shapes                           1.08e-01             1.24
+largest p among allowed shapes                                      1.39e-01             1.08
+largest p over all 151 shapes (BPL 0->3, bend 1 yr)                 1.87e-01             0.89
+wrote pred_pks0521_1p1yr_emp.json, pred_pks0521_1p1yr_emp.png

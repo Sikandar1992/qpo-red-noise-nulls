@@ -1,0 +1,150 @@
+=== PG 1553+113 (J1555.7+1111) ===
+1 sources listed; cadence monthly; quantity flux
+  1 PG 1553+113              BPL 0.5->2, bend 3 yr        pl_fit 4.0e-04  bpl_avg 3.5e-03  P 2.07 yr  (3100 s, total 3100 s)
+
+Status: ok: 1
+
+1 light curves analysed. Chance expectation at 3 sigma: 0.00
+Bending shape chosen as best: 1 of 1
+procedure   p<0.0027  p<0.0455
+pl_fit             1         1
+pl_cal             1         1
+bpl_fit            0         1
+bpl_cal            1         1
+bpl_avg            0         1
+bpl_sup            0         1
+
+Split by duty cycle (median 0.5%): counts at 3 sigma
+  duty above median      N   0  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   1  pl_fit 1  pl_cal 1  bpl_fit 0  bpl_cal 1  bpl_avg 0  bpl_sup 0
+  BLL                    N   1  pl_fit 1  pl_cal 1  bpl_fit 0  bpl_cal 1  bpl_avg 0  bpl_sup 0
+
+Sources at 3 sigma with pl_fit or bpl_avg:
+      ASSOC type   duty          best_overall  P_pl_fit_yr  p_pl_fit  p_bpl_fit  p_bpl_avg  p_bpl_sup
+PG 1553+113  BLL 0.0053 BPL 0.5->2, bend 3 yr     2.072055    0.0004   0.007299   0.003493    0.01782
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*
+=== NVSS J141826-023336 (J1418.4-0233) ===
+1 sources listed; cadence monthly; quantity flux
+  1 NVSS J141826-023336      BPL 0->3, bend 2 yr          pl_fit 2.5e-02  bpl_avg 3.5e-01  P 2.46 yr  (2599 s, total 2599 s)
+
+Status: ok: 1
+
+1 light curves analysed. Chance expectation at 3 sigma: 0.00
+Bending shape chosen as best: 1 of 1
+procedure   p<0.0027  p<0.0455
+pl_fit             0         1
+pl_cal             0         1
+bpl_fit            0         0
+bpl_cal            0         0
+bpl_avg            0         0
+bpl_sup            0         0
+
+Split by duty cycle (median 0.0%): counts at 3 sigma
+  duty above median      N   0  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  BLL                    N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*
+=== PKS 0447-439 (J0449.4-4350) ===
+1 sources listed; cadence monthly; quantity flux
+  1 PKS 0447-439             BPL 0.5->2.5, bend 1 yr      pl_fit 1.2e-03  bpl_avg 7.3e-02  P 1.22 yr  (3469 s, total 3469 s)
+
+Status: ok: 1
+
+1 light curves analysed. Chance expectation at 3 sigma: 0.00
+Bending shape chosen as best: 1 of 1
+procedure   p<0.0027  p<0.0455
+pl_fit             1         1
+pl_cal             0         1
+bpl_fit            0         0
+bpl_cal            0         0
+bpl_avg            0         0
+bpl_sup            0         0
+
+Split by duty cycle (median 8.4%): counts at 3 sigma
+  duty above median      N   0  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   1  pl_fit 1  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  BLL                    N   1  pl_fit 1  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+
+Sources at 3 sigma with pl_fit or bpl_avg:
+       ASSOC type  duty            best_overall  P_pl_fit_yr  p_pl_fit  p_bpl_fit  p_bpl_avg  p_bpl_sup
+PKS 0447-439  BLL 0.084 BPL 0.5->2.5, bend 1 yr     1.215606    0.0012   0.080892   0.072662   0.099298
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*
+=== PKS 0537-441 (J0538.8-4405) ===
+1 sources listed; cadence monthly; quantity flux
+  1 PKS 0537-441             BPL 1->3, bend 0.5 yr        pl_fit 6.8e-03  bpl_avg 1.5e-01  P 0.74 yr  (4478 s, total 4478 s)
+
+Status: ok: 1
+
+1 light curves analysed. Chance expectation at 3 sigma: 0.00
+Bending shape chosen as best: 1 of 1
+procedure   p<0.0027  p<0.0455
+pl_fit             0         1
+pl_cal             0         1
+bpl_fit            0         0
+bpl_cal            0         0
+bpl_avg            0         0
+bpl_sup            0         0
+
+Split by duty cycle (median 16.6%): counts at 3 sigma
+  duty above median      N   0  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  BLL                    N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*
+=== TXS 0059+581 (J0102.8+5824) ===
+1 sources listed; cadence monthly; quantity flux
+  1 TXS 0059+581             BPL 0->2, bend 2 yr          pl_fit 1.5e-02  bpl_avg 4.8e-01  P 0.88 yr  (3652 s, total 3652 s)
+
+Status: ok: 1
+
+1 light curves analysed. Chance expectation at 3 sigma: 0.00
+Bending shape chosen as best: 1 of 1
+procedure   p<0.0027  p<0.0455
+pl_fit             0         1
+pl_cal             0         1
+bpl_fit            0         0
+bpl_cal            0         0
+bpl_avg            0         0
+bpl_sup            0         0
+
+Split by duty cycle (median 9.6%): counts at 3 sigma
+  duty above median      N   0  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  FSRQ                   N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*
+=== all ===
+150 sources listed; cadence monthly; quantity flux
+ 62 NVSS J141826-023336      BPL 0->3, bend 2 yr          pl_fit 2.5e-02  bpl_avg 3.5e-01  P 2.46 yr  (0 s, total 0 s)
+ 76 PG 1553+113              BPL 0.5->2, bend 3 yr        pl_fit 4.0e-04  bpl_avg 3.5e-03  P 2.07 yr  (0 s, total 0 s)
+ 84 PKS 0447-439             BPL 0.5->2.5, bend 1 yr      pl_fit 1.2e-03  bpl_avg 7.3e-02  P 1.22 yr  (0 s, total 0 s)
+ 86 PKS 0537-441             BPL 1->3, bend 0.5 yr        pl_fit 6.8e-03  bpl_avg 1.5e-01  P 0.74 yr  (0 s, total 0 s)
+136 TXS 0059+581             BPL 0->2, bend 2 yr          pl_fit 1.5e-02  bpl_avg 4.8e-01  P 0.88 yr  (0 s, total 0 s)
+
+Status: no result: 63, skipped: UL fraction 0.15: 5, ok: 5, skipped: UL fraction 0.14: 4, skipped: UL fraction 0.33: 4, skipped: UL fraction 0.18: 4, skipped: UL fraction 0.17: 4, skipped: UL fraction 0.12: 4, skipped: UL fraction 0.38: 3, skipped: UL fraction 0.23: 3, skipped: UL fraction 0.11: 3, skipped: UL fraction 0.24: 3, skipped: UL fraction 0.59: 3, skipped: UL fraction 0.31: 3, skipped: UL fraction 0.47: 2, skipped: UL fraction 0.62: 2, skipped: UL fraction 0.55: 2, skipped: UL fraction 0.65: 2, skipped: UL fraction 0.52: 2, skipped: UL fraction 0.16: 2, skipped: UL fraction 0.30: 2, skipped: UL fraction 0.35: 2, skipped: UL fraction 0.46: 1, skipped: UL fraction 0.28: 1, skipped: UL fraction 0.20: 1, skipped: UL fraction 0.41: 1, skipped: UL fraction 0.50: 1, skipped: UL fraction 0.49: 1, skipped: UL fraction 0.58: 1, skipped: UL fraction 0.13: 1, skipped: UL fraction 0.56: 1, skipped: UL fraction 0.36: 1, skipped: UL fraction 0.45: 1, skipped: UL fraction 0.57: 1, skipped: UL fraction 0.29: 1, skipped: UL fraction 0.32: 1, skipped: UL fraction 0.87: 1, skipped: UL fraction 0.71: 1, skipped: UL fraction 0.42: 1, skipped: UL fraction 0.39: 1, skipped: UL fraction 0.26: 1, skipped: UL fraction 0.27: 1, skipped: UL fraction 0.19: 1, skipped: UL fraction 0.40: 1, skipped: UL fraction 0.51: 1
+
+5 light curves analysed. Chance expectation at 3 sigma: 0.01
+Bending shape chosen as best: 5 of 5
+procedure   p<0.0027  p<0.0455
+pl_fit             2         5
+pl_cal             1         5
+bpl_fit            0         1
+bpl_cal            1         1
+bpl_avg            0         1
+bpl_sup            0         1
+
+Split by duty cycle (median 8.4%): counts at 3 sigma
+  duty above median      N   2  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  duty at/below median   N   3  pl_fit 2  pl_cal 1  bpl_fit 0  bpl_cal 1  bpl_avg 0  bpl_sup 0
+  FSRQ                   N   1  pl_fit 0  pl_cal 0  bpl_fit 0  bpl_cal 0  bpl_avg 0  bpl_sup 0
+  BLL                    N   4  pl_fit 2  pl_cal 1  bpl_fit 0  bpl_cal 1  bpl_avg 0  bpl_sup 0
+
+Sources at 3 sigma with pl_fit or bpl_avg:
+       ASSOC type   duty            best_overall  P_pl_fit_yr  p_pl_fit  p_bpl_fit  p_bpl_avg  p_bpl_sup
+ PG 1553+113  BLL 0.0053   BPL 0.5->2, bend 3 yr     2.072055    0.0004   0.007299   0.003493   0.017820
+PKS 0447-439  BLL 0.0840 BPL 0.5->2.5, bend 1 yr     1.215606    0.0012   0.080892   0.072662   0.099298
+
+Wrote qpo_batch_emp_s2_monthly_flux/qpo_batch_summary.csv and qpo_batch_pvalues.*

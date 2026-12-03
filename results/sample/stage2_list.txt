@@ -1,0 +1,6 @@
+# 4FGL  name  smallest_p  null  run
+J1555.7+1111	PG 1553+113	2.50e-04	pl_fit	qpo_batch_monthly_logflux
+J1418.4-0233	NVSS J141826-023336	8.75e-04	pl_cal	qpo_batch_monthly_logflux
+J0449.4-4350	PKS 0447-439	2.25e-03	pl_fit	qpo_batch_emp_monthly_flux
+J0538.8-4405	PKS 0537-441	3.00e-03	pl_fit	qpo_batch_emp_monthly_flux
+J0102.8+5824	TXS 0059+581	7.00e-03	pl_fit	qpo_batch_emp_monthly_flux

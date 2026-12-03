@@ -1,0 +1,6 @@
+# versions used for the paper (Python 3.8.8)
+numpy==1.23.5
+scipy==1.10.1
+matplotlib==3.7.5
+astropy==5.2.2
+pandas==2.0.3

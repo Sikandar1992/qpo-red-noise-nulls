@@ -1,0 +1,49 @@
+{
+ "label": "PG 1553+113 fixed flux marginal",
+ "quantity": "flux",
+ "period": 2.18,
+ "cutoff_mjd": 57222.65,
+ "n_train": 83,
+ "n_test": 137,
+ "r_obs": 0.24525400522928228,
+ "r_per_period": {
+  "2.02": 0.17946802069190324,
+  "2.06": 0.4646797057590325,
+  "2.10": 0.5811207907826477,
+  "2.14": 0.5144525921194625,
+  "2.18": 0.32010010541063627,
+  "2.22": 0.0791272461045181,
+  "2.26": -0.11629937762165003,
+  "2.30": -0.21567215065948991,
+  "2.34": -0.21966597031440238
+ },
+ "sigma_period": 0.08,
+ "p_floor": 1.999960000799984e-05,
+ "simulation": "Emmanoulopoulos",
+ "intrinsic_pdf": "lognormal",
+ "sigma_lnF": 0.27740445893467275,
+ "emp_iter_max": 200,
+ "white_fraction": 0.15399587195255676,
+ "results": {
+  "best power law (PL 1.2)": {
+   "p": 0.004199916001679967,
+   "sigma_one_sided": 2.6355610255504094
+  },
+  "best overall (BPL 0.5->2, bend 2 yr)": {
+   "p": 0.012679746405071898,
+   "sigma_one_sided": 2.235882135471647
+  },
+  "likelihood average over 110 allowed shapes": {
+   "p": 0.009203230556277758,
+   "sigma_one_sided": 2.3573384731758362
+  },
+  "largest p among allowed shapes": {
+   "p": 0.03361932761344773,
+   "sigma_one_sided": 1.8300754644619186
+  },
+  "largest p over all 151 shapes (BPL 0->3, bend 2 yr)": {
+   "p": 0.03361932761344773,
+   "sigma_one_sided": 1.8300754644619186
+  }
+ }
+}

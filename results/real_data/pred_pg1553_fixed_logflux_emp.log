@@ -1,0 +1,15 @@
+PG 1553+113, fixed, ln flux, E13: logflux; period 2.18 yr; training 83 bins (to MJD 57222.65), test 137 bins (11.3 yr, 5.2 cycles); 1 straddling bin(s) unused
+E13 simulations: intrinsic normal distribution, sigma(ln F) = 0.277 (measurement noise removed); at most 200 iterations
+E13 check on 500 curves (PL 1): mean iterations 20.1, not converged 0 (0.0 %)
+simulations done in 2061 s
+
+correlation of post-claim data with the predicted cycle: r = 0.341
+predicted maxima after the cutoff (from training phase): 2017.14, 2019.32, 2021.50, 2023.68, 2025.86
+
+null                                                                       p  sigma (1-sided)
+best power law (PL 1.4)                                             4.98e-03             2.58
+best overall (BPL 0.5->2.5, bend 2 yr)                              2.08e-02             2.04
+likelihood average over 97 allowed shapes                           1.68e-02             2.13
+largest p among allowed shapes                                      3.88e-02             1.77
+largest p over all 151 shapes (BPL 0->3, bend 2 yr)                 3.88e-02             1.77
+wrote pred_pg1553_fixed_logflux_emp.json, pred_pg1553_fixed_logflux_emp.png

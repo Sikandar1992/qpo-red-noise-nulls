@@ -1,0 +1,22 @@
+upper limit at Jan 21 2014 (< 6.28e-8): treated as a missing bin
+upper limit at Jan 16 2015 (< 3.30e-8): treated as a missing bin
+PKS 0521-36, fixed, ln flux, E13: 220 of 222 bins of 30 d (18.2 yr), 2 missing; quantity logflux; measurement noise = 9.3 % of variance; 168 trial periods 0.5-6.1 yr
+E13 simulations: intrinsic normal distribution, sigma(ln F) = 0.603 (measurement noise removed); at most 200 iterations
+E13 check on 500 curves (PL 1): mean iterations 20.1, not converged 0 (0.0 %)
+simulations done in 1648 s
+
+Best power law: PL 0.8
+Best overall:   BPL 0.5->1.5, bend 0.5 yr  (log-likelihood better than best power law by 0.2)
+Shapes within log-likelihood 8 of best: 100 (74 bending)
+
+null procedure                                   period [yr]    p-value  sigma
+power law, best fit                                     2.28   1.42e-02   2.45
+bending PL, best fit                                    2.28   2.94e-02   2.18
+power law, calibrated                                   2.28   1.63e-02   2.40
+bending PL, calibrated at best fit                      2.28   1.84e-02   2.36
+bending PL, calibrated, averaged (recommended)          2.28   2.21e-02   2.29
+bending PL, confidence set (most cautious)              2.28   4.72e-02   1.98
+
+Highest Lomb-Scargle peak: 2.28 yr
+Smallest calibrated p-value reachable: 5.0e-05 (4.06 sigma)
+wrote pks0521_fixed_logflux_emp.json, pks0521_fixed_logflux_emp.png

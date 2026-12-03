@@ -1,0 +1,45 @@
+{
+ "label": "PKS 0521-36, 806d, ln flux, E13",
+ "quantity": "logflux",
+ "period": 2.2067,
+ "cutoff_mjd": 60187.0,
+ "n_train": 180,
+ "n_test": 39,
+ "r_obs": 0.3561323760136981,
+ "predicted_maxima_year": [
+  2024.0845375603844,
+  2026.2912375603844,
+  2028.4979375603843,
+  2030.7046375603845,
+  2032.9113375603845,
+  2035.1180375603844
+ ],
+ "p_floor": 4.999750012499375e-05,
+ "simulation": "Emmanoulopoulos",
+ "intrinsic_pdf": "normal",
+ "sigma_lnF": 0.6028873407737084,
+ "emp_iter_max": 200,
+ "white_fraction": 0.09257890340912907,
+ "results": {
+  "best power law (PL 0.8)": {
+   "p": 0.10244487775611219,
+   "sigma_one_sided": 1.2677429664561455
+  },
+  "best overall (PL 0.8)": {
+   "p": 0.10244487775611219,
+   "sigma_one_sided": 1.2677429664561455
+  },
+  "likelihood average over 101 allowed shapes": {
+   "p": 0.11672215142680546,
+   "sigma_one_sided": 1.1915332723134007
+  },
+  "largest p among allowed shapes": {
+   "p": 0.19329033548322583,
+   "sigma_one_sided": 0.8658349663887935
+  },
+  "largest p over all 151 shapes (BPL 0->3, bend 3 yr)": {
+   "p": 0.2359382030898455,
+   "sigma_one_sided": 0.7194293697945573
+  }
+ }
+}
